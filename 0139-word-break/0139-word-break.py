@@ -17,6 +17,6 @@ class Solution(object):
 
                     dp[i] = True
 
-                    break
+                    
 
         return dp[n]
