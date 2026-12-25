@@ -193,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/Ritu1331/leetcode_solution/tree/master/0547-number-of-provinces) |
 | [0572-subtree-of-another-tree](https://github.com/Ritu1331/leetcode_solution/tree/master/0572-subtree-of-another-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Ritu1331/leetcode_solution/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0672-bulb-switcher-ii](https://github.com/Ritu1331/leetcode_solution/tree/master/0672-bulb-switcher-ii) |
 | [0743-network-delay-time](https://github.com/Ritu1331/leetcode_solution/tree/master/0743-network-delay-time) |
 | [0778-swim-in-rising-water](https://github.com/Ritu1331/leetcode_solution/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/Ritu1331/leetcode_solution/tree/master/0785-is-graph-bipartite) |
@@ -221,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/Ritu1331/leetcode_solution/tree/master/0322-coin-change) |
 | [0547-number-of-provinces](https://github.com/Ritu1331/leetcode_solution/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Ritu1331/leetcode_solution/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0672-bulb-switcher-ii](https://github.com/Ritu1331/leetcode_solution/tree/master/0672-bulb-switcher-ii) |
 | [0743-network-delay-time](https://github.com/Ritu1331/leetcode_solution/tree/master/0743-network-delay-time) |
 | [0778-swim-in-rising-water](https://github.com/Ritu1331/leetcode_solution/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/Ritu1331/leetcode_solution/tree/master/0785-is-graph-bipartite) |
@@ -275,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0628-maximum-product-of-three-numbers](https://github.com/Ritu1331/leetcode_solution/tree/master/0628-maximum-product-of-three-numbers) |
 | [0633-sum-of-square-numbers](https://github.com/Ritu1331/leetcode_solution/tree/master/0633-sum-of-square-numbers) |
 | [0668-kth-smallest-number-in-multiplication-table](https://github.com/Ritu1331/leetcode_solution/tree/master/0668-kth-smallest-number-in-multiplication-table) |
+| [0672-bulb-switcher-ii](https://github.com/Ritu1331/leetcode_solution/tree/master/0672-bulb-switcher-ii) |
 | [0877-stone-game](https://github.com/Ritu1331/leetcode_solution/tree/master/0877-stone-game) |
 | [0973-k-closest-points-to-origin](https://github.com/Ritu1331/leetcode_solution/tree/master/0973-k-closest-points-to-origin) |
 | [1140-stone-game-ii](https://github.com/Ritu1331/leetcode_solution/tree/master/1140-stone-game-ii) |
@@ -832,6 +835,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/Ritu1331/leetcode_solution/tree/master/0067-add-binary) |
 | [0136-single-number](https://github.com/Ritu1331/leetcode_solution/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/Ritu1331/leetcode_solution/tree/master/0191-number-of-1-bits) |
+| [0672-bulb-switcher-ii](https://github.com/Ritu1331/leetcode_solution/tree/master/0672-bulb-switcher-ii) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Ritu1331/leetcode_solution/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 ## Number Theory
 |  |
