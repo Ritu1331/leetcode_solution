@@ -1,23 +1,29 @@
-class Solution(object):
+
+class Solution:
     def minEatingSpeed(self, piles, h):
+
+        def calculateHours(speed):
+            hours = 0
+
+            for i in range(len(piles)):
+                hours += piles[i] // speed
+
+                if piles[i] % speed != 0:
+                    hours += 1
+
+            return hours
 
         low = 1
         high = max(piles)
-        ans = high
+        res = 0
 
         while low <= high:
 
             mid = (low + high) // 2
 
-            hours = 0
-
-            for pile in piles:
-                hours += (pile + mid - 1) // mid
-
-            if hours <= h:
-                ans = mid          # Store current valid speed
-                high = mid - 1     # Try to find a smaller valid speed
+            if calculateHours(mid) <= h:
+                high = mid - 1
             else:
-                low = mid + 1      # Need a larger speed
+                low = mid + 1
 
-        return ans
+        return low
